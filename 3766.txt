@@ -27,3 +27,6 @@ https://imgbasket.com/i/DSjtYqVQtnwLxAtLsP_0og.mkv
 #EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/8/5/2/0/5/1/852051-lemang-aidilfitri-si-bujang-sepah-0-230-0-345-crop.jpg?v=7feb2fdada" group-title="KOLEKSI MOVIE KOI",Lemang Aidilfitri si Bujang Sepah
 https://imgbasket.com/i/4Bo4_SIkG8-pEo988MJDtw.mp4
 
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjRiNmYzMTItZTcwZS00MTQ2LWIwMDItMTE0NjM1ZTA3MTE2XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Sumolah 2007
+https://imgbasket.com/i/NvHoNBfhKOuGx4gC9YhIog.mkv
+
