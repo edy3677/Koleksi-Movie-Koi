@@ -23,3 +23,7 @@ https://imgbasket.com/i/rfOq2wG50XiYojt7PpRS6A.mp4
 
 #EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/8/8/0/4/0/2/880402-sebuah-piala-seekor-kambing-0-230-0-345-crop.jpg?v=0d987e3654" group-title="KOLEKSI MOVIE KOI",Sebuah Piala Seekor Kambing 2012
 https://imgbasket.com/i/DSjtYqVQtnwLxAtLsP_0og.mkv
+
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/8/5/2/0/5/1/852051-lemang-aidilfitri-si-bujang-sepah-0-230-0-345-crop.jpg?v=7feb2fdada" group-title="KOLEKSI MOVIE KOI",Lemang Aidilfitri si Bujang Sepah
+https://imgbasket.com/i/4Bo4_SIkG8-pEo988MJDtw.mp4
+
