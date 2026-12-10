@@ -30,3 +30,6 @@ https://imgbasket.com/i/4Bo4_SIkG8-pEo988MJDtw.mp4
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjRiNmYzMTItZTcwZS00MTQ2LWIwMDItMTE0NjM1ZTA3MTE2XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Sumolah 2007
 https://imgbasket.com/i/NvHoNBfhKOuGx4gC9YhIog.mkv
 
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjRiNmYzMTItZTcwZS00MTQ2LWIwMDItMTE0NjM1ZTA3MTE2XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Sumolah 2 2007
+https://drive.google.com/uc?export=download&id=1QKL1PwJZgEk0nxvXCSI3em9R13GemmND
+
