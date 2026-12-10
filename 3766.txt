@@ -1,0 +1,22 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmY1ODc5NmItNzk0Zi00MWE4LThkZGQtMTU4ZWU4MzMzNzgyXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray (1992)
+https://imgbasket.com/i/wsJozhfDHjp5nmo72GYmHA.mp4
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZmI4ZTA0YmMtYjAwYS00NTg3LWJiMGItNjUxZWQ0N2YzMmNmXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray 2 (1995)
+https://imgbasket.com/i/1GzLMikLgRLrjBGJx4GK1w.mp4
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTRlOGI5MzctZTJkNC00YzNkLWE4MTItM2Q1YmFlYTZmNzc3XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray 3 (2019)
+https://imgbasket.com/i/Sww1SRBCum_6rYyT6nxs3A.mp4
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ms/1/13/171522-senario-the-movie-0-230-0-345-crop.jpg?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original" group-title="KOLEKSI MOVIE KOI",Senario The Movie 1999
+https://imgbasket.com/i/Ggwhe7vrODwTv4syQAkf0g.mp4
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODdkYzdlYTctMjQ3NC00YzdlLWEwOTMtNjMzYTg3MTUyZDBiXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Senario Lagi 2000
+https://imgbasket.com/i/KJx9xO8Ct6Jsp-gq-HISSQ.mp4
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ms/3/3c/Poster_filem_Lagi-lagi_Senario_%282001%29.jpg?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original" group-title="KOLEKSI MOVIE KOI",Lagi Lagi Senario 2001
+https://imgbasket.com/i/MlEr4cSyNapwo6hcwJ68QA.mp4
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzhjMjVhMTMtOTdkNi00YzA0LTk3NmMtYzhiYTJlNjQyZDZlXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Bisikan Cinta 1995
+https://imgbasket.com/i/rfOq2wG50XiYojt7PpRS6A.mp4
