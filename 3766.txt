@@ -39,5 +39,5 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Terminator.Dark.Fate.2019.10
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZGQwNDdhODAtY2Y0Ni00YzFhLTk1OGUtY2RkMDAzNzBmZjAxXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Extraction.2.2023.1080p.WEBRip
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Extraction.2.2023.1080p.WEBRip
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHeNnhDjf-8NCS4WjoXDcVEOq14OG-A-QYRy4q1aOLLQWCb98O1TBnRb15TgivORfiiMVTCm7V3c-BrEmH0vy861k6DEPaIJDpe5OQV92Mz6nlMzPspyEx-YK6hnyBNj_bv-8LWg0ByzE/s1600/SorokBauBudu.jpg" group-title="KOLEKSI MOVIE KOI",Extraction.2.2023.1080p.WEBRip
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHeNnhDjf-8NCS4WjoXDcVEOq14OG-A-QYRy4q1aOLLQWCb98O1TBnRb15TgivORfiiMVTCm7V3c-BrEmH0vy861k6DEPaIJDpe5OQV92Mz6nlMzPspyEx-YK6hnyBNj_bv-8LWg0ByzE/s1600/SorokBauBudu.jpg" group-title="KOLEKSI MOVIE KOI",Sorok Bau Budu
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Sorok-Bau-Budu
