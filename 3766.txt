@@ -10,13 +10,13 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray2-1995
 https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray3-2019
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ms/1/13/171522-senario-the-movie-0-230-0-345-crop.jpg?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original" group-title="KOLEKSI MOVIE KOI",Senario The Movie 1999
-https://imgbasket.com/i/Ggwhe7vrODwTv4syQAkf0g.mp4
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Senario.The.Movie.1999
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODdkYzdlYTctMjQ3NC00YzdlLWEwOTMtNjMzYTg3MTUyZDBiXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Senario Lagi 2000
-https://imgbasket.com/i/KJx9xO8Ct6Jsp-gq-HISSQ.mp4
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Senario.Lagi.2000
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ms/3/3c/Poster_filem_Lagi-lagi_Senario_%282001%29.jpg?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original" group-title="KOLEKSI MOVIE KOI",Lagi Lagi Senario 2001
-https://imgbasket.com/i/MlEr4cSyNapwo6hcwJ68QA.mp4
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Lagi.Lagi.Senario
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzhjMjVhMTMtOTdkNi00YzA0LTk3NmMtYzhiYTJlNjQyZDZlXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Bisikan Cinta 1995
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Bisikan-Cinta-2005
@@ -25,7 +25,7 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Bisikan-Cinta-2005
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Sebuah-Piala-Seekor-Kambing-2012
 
 #EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/8/5/2/0/5/1/852051-lemang-aidilfitri-si-bujang-sepah-0-230-0-345-crop.jpg?v=7feb2fdada" group-title="KOLEKSI MOVIE KOI",Lemang Aidilfitri si Bujang Sepah
-https://imgbasket.com/i/4Bo4_SIkG8-pEo988MJDtw.mp4
+https://koleksi-koi.trickkeviral9.workers.dev/movie/LEMANG-SI-BUJANG-SEPAH
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjRiNmYzMTItZTcwZS00MTQ2LWIwMDItMTE0NjM1ZTA3MTE2XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Sumolah 2007
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Sumolah-2007
