@@ -4,7 +4,7 @@
 https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray-1992
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZmI4ZTA0YmMtYjAwYS00NTg3LWJiMGItNjUxZWQ0N2YzMmNmXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray 2 (1995)
-https://imgbasket.com/i/1GzLMikLgRLrjBGJx4GK1w.mp4
+https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray2-1995
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTRlOGI5MzctZTJkNC00YzNkLWE4MTItM2Q1YmFlYTZmNzc3XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray 3 (2019)
 https://imgbasket.com/i/Sww1SRBCum_6rYyT6nxs3A.mp4
