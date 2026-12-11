@@ -35,3 +35,6 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Blade.Runner.2049.2017.1080p
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTU2OGFhYjktNDJhMC00NmU5LWE1OWItNzg5ODU1MzdmNTZkXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Terminator.Dark.Fate.2019.1080p.BluRay
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Terminator.Dark.Fate.2019.1080p.BluRay
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZGQwNDdhODAtY2Y0Ni00YzFhLTk1OGUtY2RkMDAzNzBmZjAxXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Extraction.2.2023.1080p.WEBRip
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Extraction.2.2023.1080p.WEBRip
