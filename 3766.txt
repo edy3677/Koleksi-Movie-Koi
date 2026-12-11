@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmY1ODc5NmItNzk0Zi00MWE4LThkZGQtMTU4ZWU4MzMzNzgyXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray (1992)
-https://imgbasket.com/i/wsJozhfDHjp5nmo72GYmHA.mp4
+https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray-1992
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZmI4ZTA0YmMtYjAwYS00NTg3LWJiMGItNjUxZWQ0N2YzMmNmXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray 2 (1995)
 https://imgbasket.com/i/1GzLMikLgRLrjBGJx4GK1w.mp4
