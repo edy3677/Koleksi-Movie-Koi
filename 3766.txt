@@ -7,7 +7,7 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray-1992
 https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray2-1995
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTRlOGI5MzctZTJkNC00YzNkLWE4MTItM2Q1YmFlYTZmNzc3XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray 3 (2019)
-https://imgbasket.com/i/Sww1SRBCum_6rYyT6nxs3A.mp4
+https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray3-2019
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ms/1/13/171522-senario-the-movie-0-230-0-345-crop.jpg?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original" group-title="KOLEKSI MOVIE KOI",Senario The Movie 1999
 https://imgbasket.com/i/Ggwhe7vrODwTv4syQAkf0g.mp4
