@@ -29,3 +29,6 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/LEMANG-SI-BUJANG-SEPAH
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjRiNmYzMTItZTcwZS00MTQ2LWIwMDItMTE0NjM1ZTA3MTE2XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Sumolah 2007
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Sumolah-2007
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVAqS5GMDEQv4ZEOXv66ZIqTu_0vlacicgU9Gzj8WGovpJYSdUccaWQVo&s=10" group-title="KOLEKSI MOVIE KOI",Blade.Runner.2049.2017.1080p.BluRay
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Blade.Runner.2049.2017.1080p.BluRay
