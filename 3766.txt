@@ -64,13 +64,17 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Bujang.Sepah.Silalitamplom.2
 # DRAMA KOREA
 ################################
 
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E1
+#EXTINF:-1 tvg-id="the-manipulated-e1" tvg-name="The Manipulated E1" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E1
 https://domain-anda.workers.dev/movie/the-manipulated-e1
 
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E2
+#EXTINF:-1 tvg-id="the-manipulated-e2" tvg-name="The Manipulated E2" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E2
 https://domain-anda.workers.dev/movie/the-manipulated-e2
 
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E3
+#EXTINF:-1 tvg-id="the-manipulated-e3" tvg-name="The Manipulated E3" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E3
+https://domain-anda.workers.dev/movie/the-manipulated-e1
+
+#EXTINF:-1 tvg-id="the-manipulated-e2" tvg-name="The Manipulated E2" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E2
+https://domain-anda.workers.dev/movie/the-manipulated-e2"https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E3
 https://domain-anda.workers.dev/movie/the-manipulated-e3
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E4
