@@ -53,3 +53,22 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Tali-telemovie-kelantan
 
 #EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w94_and_h141_face/ncTZeeZgRCFICrdF2NMMdEnpdd8.jpg" group-title="KOLEKSI MOVIE KOI",Bujang Sepah Silalitamplom 2009
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Bujang.Sepah.Silalitamplom.2009
+
+
+
+
+
+
+
+################################
+# DRAMA KOREA
+################################
+
+#EXTINF:-1 group-title="DRAMA KOREA / WEAK HERO", Weak Hero E1
+https://domain-anda.workers.dev/movie/weak-hero-e1
+
+#EXTINF:-1 group-title="DRAMA KOREA / WEAK HERO", Weak Hero E2
+https://domain-anda.workers.dev/movie/weak-hero-e2
+
+#EXTINF:-1 group-title="DRAMA KOREA / WEAK HERO", Weak Hero E3
+https://domain-anda.workers.dev/movie/weak-hero-e3
