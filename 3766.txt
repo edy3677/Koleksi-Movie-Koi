@@ -97,5 +97,5 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/the-manipulated-e10
 #EXTINF:-1 tvg-id="the-manipulated-e11" tvg-name="The Manipulated E11" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E11
 https://koleksi-koi.trickkeviral9.workers.dev/movie/the-manipulated-e11
 
-#EXTINF:-1 tvg-id="the-manipulated-e12" tvg-name="The Manipulated E12" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E12 END
+#EXTINF:-1 tvg-id="the-manipulated-e12" tvg-name="The Manipulated E12" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E12
 https://koleksi-koi.trickkeviral9.workers.dev/movie/the-manipulated-e12
