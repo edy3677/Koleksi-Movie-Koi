@@ -99,3 +99,49 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/the-manipulated-e11
 
 #EXTINF:-1 tvg-id="the-manipulated-e12" tvg-name="The Manipulated E12" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg" group-title="DRAMA KOREA / The Manipulated",The Manipulated E12
 https://koleksi-koi.trickkeviral9.workers.dev/movie/the-manipulated-e12
+
+################################
+# GELAK KHAS
+################################
+
+#EXTINF:-1 tvg-id="gelak-khas-e1" tvg-name="Gelak Khas E1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E1
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e1
+
+#EXTINF:-1 tvg-id="gelak-khas-e2" tvg-name="Gelak Khas E2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E2
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e2
+
+#EXTINF:-1 tvg-id="gelak-khas-e3" tvg-name="Gelak Khas E3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E3
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e3
+
+#EXTINF:-1 tvg-id="gelak-khas-e4" tvg-name="Gelak Khas E4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E4
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e4
+
+#EXTINF:-1 tvg-id="gelak-khas-e5" tvg-name="Gelak Khas E5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E5
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e5
+
+#EXTINF:-1 tvg-id="gelak-khas-e6" tvg-name="Gelak Khas E6" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E6
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e6
+
+#EXTINF:-1 tvg-id="gelak-khas-e1" tvg-name="Gelak Khas E1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E1
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e4
+
+#EXTINF:-1 tvg-id="gelak-khas-e7" tvg-name="Gelak Khas E7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E7
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e7
+
+#EXTINF:-1 tvg-id="gelak-khas-e8" tvg-name="Gelak Khas E8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E8
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e8
+
+#EXTINF:-1 tvg-id="gelak-khas-e9" tvg-name="Gelak Khas E9" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E9
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e9
+
+#EXTINF:-1 tvg-id="gelak-khas-e10" tvg-name="Gelak Khas E10" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E10
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e10
+
+#EXTINF:-1 tvg-id="gelak-khas-e11" tvg-name="Gelak Khas E11" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E11
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e11
+
+#EXTINF:-1 tvg-id="gelak-khas-e12" tvg-name="Gelak Khas E12" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E12
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e12
+
+#EXTINF:-1 tvg-id="gelak-khas-e13" tvg-name="Gelak Khas E13" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E13
+https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e13
