@@ -30,10 +30,10 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/LEMANG-SI-BUJANG-SEPAH
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNjRiNmYzMTItZTcwZS00MTQ2LWIwMDItMTE0NjM1ZTA3MTE2XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Sumolah 2007
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Sumolah-2007
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVAqS5GMDEQv4ZEOXv66ZIqTu_0vlacicgU9Gzj8WGovpJYSdUccaWQVo&s=10" group-title="KOLEKSI MOVIE KOI",Blade.Runner.2049.2017.1080p.BluRay
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVAqS5GMDEQv4ZEOXv66ZIqTu_0vlacicgU9Gzj8WGovpJYSdUccaWQVo&s=10" group-title="KOLEKSI MOVIE KOI",Blade Runner 2049 2017 1080p BluRay
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Blade.Runner.2049.2017.1080p.BluRay
 
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTU2OGFhYjktNDJhMC00NmU5LWE1OWItNzg5ODU1MzdmNTZkXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Terminator.Dark.Fate.2019.1080p.BluRay
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTU2OGFhYjktNDJhMC00NmU5LWE1OWItNzg5ODU1MzdmNTZkXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Terminator Dark Fate 2019 1080p BluRay
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Terminator.Dark.Fate.2019.1080p.BluRay
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZGQwNDdhODAtY2Y0Ni00YzFhLTk1OGUtY2RkMDAzNzBmZjAxXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Extraction.2.2023.1080p.WEBRip
@@ -57,6 +57,14 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Bujang.Sepah.Silalitamplom.2
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9kSPWq5Y/image.png" group-title="KOLEKSI MOVIE KOI",Daun Ketupat Kering 2010
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Daun-Ketupat-Kering-2010
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8a/Avengers_Endgame_Encore_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="KOLEKSI MOVIE KOI",Avengers Endgame 2019 Encore 1080p WEB-DL
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Avengers.Endgame.2019.Encore
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDQxZDM1NGYtOTlmMS00ZDUxLWJlNDEtZjRiMGIyNzZmM2U0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="KOLEKSI MOVIE KOI",Beware Boiuna 2026 1080p WEB-DL
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Beware.Boiuna.2026
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTAyNGQyZDAtZDcwMi00ZDQwLWI0M2MtNzBiYzI5MjEwMTgxXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Blood Devotion 2026 1080p WEB-DL
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Blood.Devotion.2026
 
 
 
