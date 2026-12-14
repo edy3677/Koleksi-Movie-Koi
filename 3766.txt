@@ -133,9 +133,6 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e5
 #EXTINF:-1 tvg-id="gelak-khas-e6" tvg-name="Gelak Khas E6" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E6
 https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e6
 
-#EXTINF:-1 tvg-id="gelak-khas-e1" tvg-name="Gelak Khas E1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E1
-https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e4
-
 #EXTINF:-1 tvg-id="gelak-khas-e7" tvg-name="Gelak Khas E7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E7
 https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e7
 
