@@ -3,7 +3,7 @@
 #EXTINF:-1 type="playlist",KOLEKSI JSTORE7 PREMIUM
 https://raw.githubusercontent.com/Jstore7/playlist-files/refs/heads/main/Mp.txt
 
-#EXTINF:-1 type="playlist",KOLEKSI P.RAMLEE,VOD ASEAN,INDONESIA,KOREA,MALAY,UNIFI
+#EXTINF:-1 type="playlist",KOLEKSI P.RAMLEE VOD ASEAN INDONESIA KOREA MALAY UNIFI
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/Koleksi%20lain
 
 #EXTINF:-1 type="playlist",VOD MUSIC
