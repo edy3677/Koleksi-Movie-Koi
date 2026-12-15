@@ -153,3 +153,24 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e12
 
 #EXTINF:-1 tvg-id="gelak-khas-e13" tvg-name="Gelak Khas E13" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E13
 https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e13
+
+################################
+# TAMBAHAN PLAYLIST 1
+################################
+#EXTINF:-1 group-title="KOLEKSI TAMBAHAN 1",Movie A
+https://contoh.com/movie-a.m3u8
+
+#EXTINF:-1 group-title="KOLEKSI TAMBAHAN 1",Movie B
+https://contoh.com/movie-b.m3u8
+
+################################
+# TAMBAHAN PLAYLIST 2
+################################
+#EXTINF:-1 group-title="KOLEKSI TAMBAHAN 2",Movie C
+https://contoh.com/movie-c.m3u8
+
+################################
+# TAMBAHAN PLAYLIST 3
+################################
+#EXTINF:-1 group-title="KOLEKSI TAMBAHAN 3",Movie D
+https://contoh.com/movie-d.m3u8
