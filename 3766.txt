@@ -155,13 +155,10 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e12
 https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e13
 
 ################################
-# TAMBAHAN PLAYLIST 1
+# KOLEKSI ASIA
 ################################
-#EXTINF:-1 group-title="KOLEKSI TAMBAHAN 1",Movie A
-https://contoh.com/movie-a.m3u8
-
-#EXTINF:-1 group-title="KOLEKSI TAMBAHAN 1",Movie B
-https://contoh.com/movie-b.m3u8
+#EXTINF:-1 group-title="KOLEKSI ASIA",Koleksi Asia
+https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/Koleksi%20lain
 
 ################################
 # TAMBAHAN PLAYLIST 2
