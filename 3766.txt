@@ -1,6 +1,3 @@
-
-#EXTM3U
-
 #EXTM3U refresh="1440" vod_library="https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/Koleksi%20lain,https://raw.githubusercontent.com/Dropbeat-Developer-2/Dropbeaterz-TV/refs/heads/General/VOD%26MUSIC.m3u,https://raw.githubusercontent.com/Dropbeat-Developer-2/SERIES/refs/heads/main/Quran.m3u,https://raw.githubusercontent.com/Dropbeat-Developer-2/SERIES/refs/heads/main/SERIES.m3u,https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/HBO_MAX.m3u,https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/VOD_Others.m3u,https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/VOD_Astro.m3u,https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/VOD_Collection.m3u,https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/VOD_English.m3u,https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/VOD_Indian.m3u,https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/VOD_Kids.m3u,https://raw.githubusercontent.com/DinasKegelapanKotaKonoha/romlah-gunadi/refs/heads/main/romlahvodwleowleowleo.m3u,https://raw.githubusercontent.com/kshshuGyUWGG799vfaga/newpilem/refs/heads/main/pilembaruvod" billed-msg="KOLEKSI MOVIE KOI"
 
 
