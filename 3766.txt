@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTM3U refresh="1440" vod_library="https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/Koleksi%20lain,https://github.com/Dropbeat-Developer-2/Dropbeaterz-TV/raw/refs/heads/General/VOD&MUSIC.m3u,https://github.com/Dropbeat-Developer-2/SERIES/raw/refs/heads/main/Quran.m3u,https://github.com/Dropbeat-Developer-2/SERIES/raw/refs/heads/main/SERIES.m3u,https://github.com/ediey7523017/freetv/raw/main/HBO_MAX.m3u,https://github.com/ediey7523017/freetv/raw/main/VOD_Others.m3u,https://github.com/ediey7523017/freetv/raw/main/VOD_Astro.m3u,https://github.com/ediey7523017/freetv/raw/main/VOD_Collection.m3u,https://github.com/ediey7523017/freetv/raw/main/VOD_English.m3u,https://github.com/ediey7523017/freetv/raw/main/VOD_Indian.m3u,https://github.com/ediey7523017/freetv/raw/main/VOD_Kids.m3u,https://raw.githubusercontent.com/DinasKegelapanKotaKonoha/romlah-gunadi/refs/heads/main/romlahvodwleowleowleo.m3u,https://raw.githubusercontent.com/kshshuGyUWGG799vfaga/newpilem/refs/heads/main/pilembaruvod" billed-msg="KOLEKSI MOVIE KOI"
+
+#EXTM3U
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmY1ODc5NmItNzk0Zi00MWE4LThkZGQtMTU4ZWU4MzMzNzgyXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",XX Ray (1992)
 https://koleksi-koi.trickkeviral9.workers.dev/movie/XX-Ray-1992
@@ -153,21 +156,3 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e12
 
 #EXTINF:-1 tvg-id="gelak-khas-e13" tvg-name="Gelak Khas E13" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIyfa-TiGu6OSjVHOWErJxx2Ye3ZLSMq1-0Ud3BhG--w&s=10" group-title="GELAK KHAS",Gelak Khas E13
 https://koleksi-koi.trickkeviral9.workers.dev/movie/gelak-khas-e13
-
-################################
-# KOLEKSI ASIA
-################################
-#EXTINF:-1 group-title="KOLEKSI ASIA",Koleksi Asia
-https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/Koleksi%20lain
-
-################################
-# TAMBAHAN PLAYLIST 2
-################################
-#EXTINF:-1 group-title="KOLEKSI TAMBAHAN 2",Movie C
-https://contoh.com/movie-c.m3u8
-
-################################
-# TAMBAHAN PLAYLIST 3
-################################
-#EXTINF:-1 group-title="KOLEKSI TAMBAHAN 3",Movie D
-https://contoh.com/movie-d.m3u8
