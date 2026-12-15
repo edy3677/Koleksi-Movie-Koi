@@ -9,6 +9,9 @@ https://koleksi-koi.trickkeviral9.workers.dev/playlist/marvel-1
 #EXTINF:-1 type="playlist",KOLEKSI PUTRA PERLIS 74 2
 https://koleksi-koi.trickkeviral9.workers.dev/playlist/marvel-2
 
+#EXTINF:-1 type="playlist",KOLEKSI PUTRA PERLIS 74 3
+https://ediey7523017.github.io/mytv/VOD_Astro.m3u
+
 #EXTINF:-1 type="playlist",KOLEKSI P.RAMLEE VOD ASEAN INDONESIA KOREA MALAY UNIFI
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/Koleksi%20lain
 
