@@ -1,5 +1,8 @@
 #EXTM3U refresh="1440" billed-msg="KOLEKSI MOVIE KOI"
 
+#EXTINF:-1 type="playlist",KOLEKSI JSTORE7 PREMIUM
+https://raw.githubusercontent.com/Jstore7/playlist-files/refs/heads/main/Mp.txt
+
 #EXTINF:-1 type="playlist",KOLEKSI LAIN
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/Koleksi%20lain
 
@@ -33,11 +36,7 @@ https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/VOD_Indian
 #EXTINF:-1 type="playlist",VOD KIDS
 https://raw.githubusercontent.com/ediey7523017/freetv/refs/heads/main/VOD_Kids.m3u
 
-#EXTINF:-1 type="playlist",ROMLAH VOD
-https://raw.githubusercontent.com/DinasKegelapanKotaKonoha/romlah-gunadi/refs/heads/main/romlahvodwleowleowleo.m3u
 
-#EXTINF:-1 type="playlist",PILEMBARU VOD
-https://raw.githubusercontent.com/kshshuGyUWGG799vfaga/newpilem/refs/heads/main/pilembaruvod
 
 
 ################################################################### KOI ###############################################################
