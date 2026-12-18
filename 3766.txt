@@ -97,7 +97,7 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Chelot.2026.1080p.WEB-DL
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmRmMWZhODYtNjQwNC00MmEwLTk0NWMtYmRjMzg4NTc3NGU2XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Terbang 2026 1080p AOTG WEB-DL
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Terbang.2026.1080p.AOTG.WEB-DL
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dXv6Mx6/hqdefault.jpg" group-title="KOLEKSI MOVIE KOI",Tali Telemovie Kelantan
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ym1JzDH5/OZa-Hz-FR7-R9g-HQ.jpg" group-title="KOLEKSI MOVIE KOI",Tali Telemovie Kelantan
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Tali-telemovie-kelantan
 
 #EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w94_and_h141_face/ncTZeeZgRCFICrdF2NMMdEnpdd8.jpg" group-title="KOLEKSI MOVIE KOI",Bujang Sepah Silalitamplom 2009
