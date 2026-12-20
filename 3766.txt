@@ -127,6 +127,9 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/X-Men.Apocalypse.2016.1080p.
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzNiYWE4NjMtMTU4OS00NmM4LWE4ZjAtYmE5OTA5NjkzODExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="KOLEKSI MOVIE KOI",X-Men Days of Future Past 2014 1080p BluRay
 https://koleksi-koi.trickkeviral9.workers.dev/movie/X.Men.Days.of.Future.Past.2014.1080p.BluRay
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRPBWc1Q/image.png" group-title="KOLEKSI MOVIE KOI",Cili Padi 1993 720p HDTV
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Cili.Padi.1993
+
 #EXTINF:-1 type="playlist" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg",The Manipulated
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/The-Manipulated.m3u
 
