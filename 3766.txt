@@ -136,6 +136,9 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Jangan.Pandang.Belakang.2007
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODc4MWQxOTgtODQxZi00M2U0LTlmNzUtN2VlMTdhMjliNDEwXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Jogho 1999 VCDRip
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Jogho.1999.VCDRip
 
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYWMwMjQ5NDgtMDI1NC00OTMyLTk2NDYtNzUwMGM4ODM2OWRjXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Kepong Gangster 2 2015 HDTV 720p 
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Kepong.Gangster.2 
+
 #EXTINF:-1 type="playlist" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg",The Manipulated
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/The-Manipulated.m3u
 
