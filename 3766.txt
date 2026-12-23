@@ -160,6 +160,12 @@ https://koleksi-koi.trickkeviral9.workers.dev/Sepahtu.Reunion.Raya.Muzikal.2021.
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTE2MjEzNzU1MV5BMl5BanBnXkFtZTgwODQwMzg5MDE@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",The Suspect 2013 KOREAN 1080p BluRay
 https://koleksi-koi.trickkeviral9.workers.dev/The.Suspect.2013
 
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQwNDM2MTMwMl5BMl5BanBnXkFtZTgwMjE4NjQxMTE@._V1_FMjpg_UX1000_.jpg" group-title="KOLEKSI MOVIE KOI",Wanted 2008 720p
+https://koleksi-koi.trickkeviral9.workers.dev/Wanted.2008.720p
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDEwMjk2MjMtMTI3ZS00ODg5LWI2ZDYtOTVkOGZlNzIyYzRjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="KOLEKSI MOVIE KOI",Your Mother Your Mother Your Mother 2026 1080p WEB-DL
+https://koleksi-koi.trickkeviral9.workers.dev/Your.Mother.Your.Mother.Your.Mother.2026
+
 #EXTINF:-1 type="playlist" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg",The Manipulated
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/The-Manipulated.m3u
 
