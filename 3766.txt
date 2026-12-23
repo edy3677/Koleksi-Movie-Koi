@@ -151,6 +151,9 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Kong.Tao.2026.1080p.NF.WEB-D
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmYxYzg3MmYtZmUxMS00ZGVhLWFlYzAtNTA5N2ZjZmQwZjM1XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",NarSata Sekutu Setan 2026 1080p
 https://koleksi-koi.trickkeviral9.workers.dev/movie/NarSata.Sekutu.Setan.2026.1080p
 
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDhlMTM0MTQtM2MzMy00OTc5LTg5M2MtYzg1NTRiODMzMzQ3XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Sepah The Movie
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Sepah.The.Movie
+
 #EXTINF:-1 type="playlist" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg",The Manipulated
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/The-Manipulated.m3u
 
