@@ -154,6 +154,12 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/NarSata.Sekutu.Setan.2026.10
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMDhlMTM0MTQtM2MzMy00OTc5LTg5M2MtYzg1NTRiODMzMzQ3XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Sepah The Movie
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Sepah.The.Movie
 
+#EXTINF:-1 tvg-logo="https://episodehive.com/image/w500/yU28xTcTRpTYknbaBCg8jGBnMTp.jpg" group-title="KOLEKSI MOVIE KOI",Sepahtu Reunion Raya Muzikal 2021 1080p HDTV
+https://koleksi-koi.trickkeviral9.workers.dev/Sepahtu.Reunion.Raya.Muzikal.2021.1080p.HDTV
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTE2MjEzNzU1MV5BMl5BanBnXkFtZTgwODQwMzg5MDE@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",The Suspect 2013 KOREAN 1080p BluRay
+https://koleksi-koi.trickkeviral9.workers.dev/The.Suspect.2013
+
 #EXTINF:-1 type="playlist" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg",The Manipulated
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/The-Manipulated.m3u
 
