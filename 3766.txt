@@ -142,6 +142,15 @@ https://koleksi-koi.trickkeviral9.workers.dev/movie/Kepong.Gangster.2
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYTYzOGM1YTQtMzZhZS00MTMyLWFkZDEtYWYxYTVlMzc0NzAwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="KOLEKSI MOVIE KOI",Kepong Gangster 2012 DVDRip
 https://koleksi-koi.trickkeviral9.workers.dev/movie/Kepong.Gangster.2012.DVDRip
 
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYTYzOGM1YTQtMzZhZS00MTMyLWFkZDEtYWYxYTVlMzc0NzAwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="KOLEKSI MOVIE KOI",Kepong Gangster 2012 DVDRip
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Kepong.Gangster.2012.DVDRip
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzY5MDE2YTAtODE4MC00ZDViLTkzZGQtZjM0MTkwNWY5YzUzXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Kong Tao 2026 1080p NF WEB-DL
+https://koleksi-koi.trickkeviral9.workers.dev/movie/Kong.Tao.2026.1080p.NF.WEB-DL
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMmYxYzg3MmYtZmUxMS00ZGVhLWFlYzAtNTA5N2ZjZmQwZjM1XkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",NarSata Sekutu Setan 2026 1080p
+https://koleksi-koi.trickkeviral9.workers.dev/movie/NarSata.Sekutu.Setan.2026.1080p
+
 #EXTINF:-1 type="playlist" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg",The Manipulated
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/The-Manipulated.m3u
 
