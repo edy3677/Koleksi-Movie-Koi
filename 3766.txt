@@ -169,6 +169,9 @@ https://koleksi-koi.trickkeviral9.workers.dev/The_Woman_In_the_White_Car_2025
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Avengers: Doomsday 2026 1080p DCP
 https://koleksi-koi.trickkeviral9.workers.dev/Avengers.Doomsday.2026
 
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg" group-title="KOLEKSI MOVIE KOI",Avengers: Doomsday 2026 1080p DCP MP4
+https://koleksi-koi.trickkeviral9.workers.dev/Avengers.Doomsday.2026.2
+
 #EXTINF:-1 type="playlist" tvg-logo="https://m.media-amazon.com/images/M/MV5BMmY0NzkzMTEtMzE0NC00ZDgwLTg5ZDQtZjY1M2ZkNjM4ZmNiXkEyXkFqcGc@._V1_FMjpg_UY1628_.jpg",The Manipulated
 https://raw.githubusercontent.com/edy3677/Koleksi-Movie-Koi/refs/heads/main/The-Manipulated.m3u
 
